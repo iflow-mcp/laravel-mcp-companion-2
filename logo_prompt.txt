@@ -1,0 +1,16 @@
+A modern, minimalist logo for Laravel Docs MCP tool. The design should feature:
+
+- A clean, elegant document or book icon in the center
+- Laravel's signature red and color scheme (Laravel red: #FF2D20)
+- Subtle tech/code elements suggesting documentation and development
+- Professional, friendly aesthetic suitable for developers
+- Simple geometric shapes with smooth curves
+- White or light background for versatility
+- The icon should be recognizable at small sizes
+- Include a subtle MCP (Model Context Protocol) integration symbol
+- Clean lines, balanced composition
+- Modern flat design with subtle depth
+
+Style: Professional, clean, tech-focused, developer-friendly
+Color palette: Laravel red (#FF2D20), white, dark gray for text/elements
+Mood: Helpful, reliable, comprehensive

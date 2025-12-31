@@ -9,7 +9,7 @@ requires-python = ">=3.12"
 dependencies = [
     "uvicorn>=0.30.0",
     "starlette>=0.50.0",
-    "toon-format @ git+https://github.com/toon-format/toon-python.git"
+    "toon-format>=0.1.0"
 ]
 keywords = ["laravel", "mcp", "documentation", "ai", "modelcontextprotocol", "php", "companion"]
 classifiers = [

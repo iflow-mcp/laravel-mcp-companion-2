@@ -1,5 +1,5 @@
 [project]
-name = "laravel-mcp-companion"
+name = "iflow-mcp_brianirish_laravel-docs-mcp"
 version = "0.7.22"
 description = "A Laravel developer's MCP companion. Get the absolute best advice, recommendations, and up-to-date documentation for the entire Laravel ecosystem."
 authors = [{name = "Brian Irish", email = "irishb@gmail.com"}]
@@ -22,9 +22,15 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules"
 ]
 
+[project.scripts]
+laravel-mcp-companion = "laravel_mcp_companion:main"
+
 [project.urls]
 Repository = "https://github.com/brianirish/laravel-mcp-companion"
 Issues = "https://github.com/brianirish/laravel-mcp-companion/issues"
+
+[tool.setuptools]
+py-modules = ["laravel_mcp_companion", "docs_updater", "mcp_tools", "toon_helpers", "shutdown_handler"]
 
 [tool.pytest.ini_options]
 minversion = "6.0"
